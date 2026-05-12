@@ -65,13 +65,13 @@ In the first execution, you may be asked to install ipykernel, in case you haven
 
 Afeter run a cell, you should see the output in the "Jupyter Interactive" window:
 
-![alt text](image-1.png)
+![alt text](figures/image-1.png)
 
 From now on, you can run edited cells in your `main.py` and see the output in the "Jupyter Interactive" window.
 
 You may also run the cells in a different order, or your the Interactive window, as you would do in a regular Jupyter notebook.
 
-![alt text](image-2.png)
+![Alt text](figures/image-2.png)
 
 ### Running the script as a whole file
 You can run the entire script using your preferred terminal. 
